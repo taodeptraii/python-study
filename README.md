@@ -16,7 +16,7 @@ A repository tracking my self-study journey in Python from the basics to practic
 
 - `01-basics/`: Exercises on basic syntax, math, and data types.
 - `02-control-flow/`: Practice with branching and conditional logic.
-- `03-mini-projects/`: Complete small scripts (password strength checker, simple CLI tools...).
+- `03-mini-projects/` *(planned)*: Complete small scripts (password strength checker, simple CLI tools...).
 
 ## 🚀 Goal
 
