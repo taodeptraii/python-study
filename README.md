@@ -1,23 +1,23 @@
 # Python Study 🐍
 
-Kho lưu trữ quá trình tự học Python từ cơ bản đến ứng dụng thực tế, tập trung vào việc nắm vững tư duy lập trình và viết các script nhỏ phục vụ học tập cũng như định hướng **Cyber Security**.
+A repository tracking my self-study journey in Python from the basics to practical applications, focused on building strong programming thinking and writing small scripts for studying and pursuing **Cyber Security**.
 
-## 📚 Lộ trình & Tiến độ
+## 📚 Roadmap & Progress
 
-- [x] Biến, kiểu dữ liệu, `input()` / `print()` và ép kiểu
-- [x] Toán tử số học & module `math` (`round`, `sqrt`,...)
-- [x] Câu lệnh điều kiện (`if` / `elif` / `else`), toán tử logic và biểu thức điều kiện rút gọn (ternary)
-- [ ] Vòng lặp (`for`, `while`)
-- [ ] Chuỗi (String), danh sách (List), từ điển (Dictionary)
-- [ ] Hàm (Functions) & xử lý lỗi (`try` / `except`)
-- [ ] Đọc/ghi file và các script tự động hóa nhỏ
+- [x] Variables, data types, `input()` / `print()`, and typecasting
+- [x] Arithmetic operators & `math` module (`round`, `sqrt`,...)
+- [x] Conditional statements (`if` / `elif` / `else`), logical operators, and conditional expressions (ternary)
+- [ ] Loops (`for`, `while`)
+- [ ] Strings, Lists, Dictionaries
+- [ ] Functions & error handling (`try` / `except`)
+- [ ] File reading/writing and small automation scripts
 
-## 📂 Cấu trúc thư mục
+## 📂 Folder Structure
 
-- `01-basics/`: Các bài tập về cú pháp cơ bản, toán học và kiểu dữ liệu.
-- `02-control-flow/`: Các bài thực hành về rẽ nhánh và logic điều kiện.
-- `03-mini-projects/`: Các script nhỏ hoàn chỉnh (kiểm tra độ mạnh mật khẩu, công cụ CLI đơn giản...).
+- `01-basics/`: Exercises on basic syntax, math, and data types.
+- `02-control-flow/`: Practice with branching and conditional logic.
+- `03-mini-projects/`: Complete small scripts (password strength checker, simple CLI tools...).
 
-## 🚀 Mục tiêu
+## 🚀 Goal
 
-Xây dựng nền tảng Python vững chắc để viết tool/script hỗ trợ học tập và thực hành an toàn thông tin (SOC / Pentest).
+Build a solid Python foundation to write tools/scripts supporting study and practice in information security (SOC / Pentest).
