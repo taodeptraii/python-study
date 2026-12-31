@@ -7,7 +7,7 @@ A repository tracking my self-study journey in Python from the basics to practic
 - [x] Variables, data types, `input()` / `print()`, and typecasting
 - [x] Arithmetic operators & `math` module (`round`, `sqrt`,...)
 - [x] Conditional statements (`if` / `elif` / `else`), logical operators, and conditional expressions (ternary)
-- [ ] Loops (`for`, `while`)
+- [x] Loops (`for`, `while`)
 - [ ] Strings, Lists, Dictionaries
 - [ ] Functions & error handling (`try` / `except`)
 - [ ] File reading/writing and small automation scripts
